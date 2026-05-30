@@ -1,0 +1,8 @@
+opencv-python
+face_recognition
+git+https://github.com/ageitgey/face_recognition_models
+mysql-connector-python
+numpy
+python-dotenv
+cmake
+dlib
